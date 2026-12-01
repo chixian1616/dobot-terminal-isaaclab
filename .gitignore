@@ -1,0 +1,6 @@
+﻿logs/
+*.mp4
+*.pt
+__pycache__/
+*.pyc
+.vscode/
